@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Jihane Bougrine 👩‍💻</h1>
  
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=6A5ACD&center=true&vCenter=true&width=500&lines=Computer+Engineering+Student;Data+Science+%26+AI+Enthusiast;Always+Learning+New+Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=6A5ACD&center=true&vCenter=true&width=500&lines=Computer+Engineering+Student;Data+Engineering+%26+Data+Analyst;Always+Learning+New+Technologies" />
 </p>
  
 ### 🙋‍♀️ About me
@@ -11,7 +11,7 @@ I'm passionate about turning data into insights and building useful web applicat
 I love clean code, continuous learning, and solving real-world problems.
  
 - 🎓 Currently studying **Génie Informatique** @ ENSA Fès
-- 🌱 Always improving my skills in **Python, Data Science & Web Dev**
+- 🌱 Always improving my skills in **Python, Data & Web Dev**
 - 📫 Reach me at **bougrine.jihane04@gmail.com**
 ---
  
@@ -55,16 +55,7 @@ I love clean code, continuous learning, and solving real-world problems.
 </p>
 
 </details>
-<details>
-<summary>📱 <b>Mobile</b></summary>
-<br>
 
-<p>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java_Android-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</p>
-
-</details>
 <details>
 <summary>🗄️ <b>Databases</b></summary>
 <br>
@@ -80,7 +71,7 @@ I love clean code, continuous learning, and solving real-world problems.
 
 </details>
 <details>
-<summary>📊 <b>Data Science & Business Intelligence</b></summary>
+<summary>📊 <b>Data Engineering & Business Intelligence</b></summary>
 <br>
 
 <p>
@@ -100,12 +91,9 @@ I love clean code, continuous learning, and solving real-world problems.
 <p>
   <img src="https://img.shields.io/badge/OOP-6A5ACD?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Design_Patterns-FF6B6B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Merise-20B2AA?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ETL-FF8C00?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Data_Warehouse-4682B4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OLAP-2E8B57?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/KNN-DC143C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/K--Means-8B008B?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Medallion_Architecture-CD7F32?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Infrastructure_as_Code-7B42BC?style=for-the-badge"/>
 </p>
@@ -132,7 +120,7 @@ I love clean code, continuous learning, and solving real-world problems.
 | Project | Description | Stack |
 |---|---|---|
 | ☁️ [Azure Data Lake Analytics](https://github.com/JIHANE-BOUGRINE/Data-Lake-Analytics) | End-to-end e-commerce data platform on Azure: Medallion architecture, automated pipeline, constellation model for BI, infrastructure as code | Azure Data Factory · Synapse Spark · ADLS Gen2 · Terraform · Power BI |
-| 🎬 Movie Recommendation System | Content-based recommender using cosine similarity | Python · Pandas · Scikit-learn · Streamlit |
+| 🎬 Movie Recommendation System | Content-based recommender using cosine similarity | Python · Pandas · Scikit-learn |
 | 🏭 Data Warehouse SNCF | Full ETL pipeline with star schema & BI dashboards | Talend · SQL Server · Power BI |
 | 🏥 Hospital Intranet | Secure internal web platform for document sharing | PHP · MySQL · JS · AJAX |
 | ♿ Smart Guide Belt | Intelligent belt for visually impaired people | Embedded Systems · Ultrasonic · GPS |
